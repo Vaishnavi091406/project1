@@ -1,0 +1,512 @@
+[
+  {
+    "id": "dsa-arr-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "question": "What is the time complexity of accessing an element in an array by its index?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+    "answer": 0,
+    "explanation": "Arrays support direct addressing, allowing any element to be accessed in O(1) constant time if the index is known."
+  },
+  {
+    "id": "dsa-arr-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "question": "Which of the following describes the memory allocation of a standard static array?",
+    "options": ["Contiguous memory blocks", "Non-contiguous memory blocks", "Allocated dynamically at runtime only", "Linked via pointers"],
+    "answer": 0,
+    "explanation": "Standard arrays are stored in contiguous memory locations, which enables fast indexing."
+  },
+  {
+    "id": "dsa-arr-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "question": "If an array is initialized as 'int arr[5] = {1, 2}', what will be the value of arr[3] in C/C++?",
+    "options": ["Garbage value", "0", "1", "Compiler error"],
+    "answer": 1,
+    "explanation": "When an array is partially initialized in C/C++, the remaining elements are automatically initialized to zero."
+  },
+  {
+    "id": "dsa-arr-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "question": "What is the time complexity of inserting an element at the beginning of a dynamic array of size n in the worst case?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+    "answer": 2,
+    "explanation": "Inserting at the beginning requires shifting all existing elements one position to the right, taking O(n) time."
+  },
+  {
+    "id": "dsa-arr-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Arrays",
+    "difficulty": "Hard",
+    "question": "What is the amortized time complexity of appending an element to a dynamic array (like std::vector in C++ or ArrayList in Java)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+    "answer": 0,
+    "explanation": "Although resizing the array takes O(n) time when it fills up, this happens infrequently. The average (amortized) cost per append is O(1)."
+  },
+  {
+    "id": "dsa-ll-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Linked Lists",
+    "difficulty": "Easy",
+    "question": "Which of the following is a key disadvantage of a singly linked list compared to a standard array?",
+    "options": ["Dynamic memory allocation", "No support for random access", "Higher insertion overhead at the head", "Requires contiguous memory blocks"],
+    "answer": 1,
+    "explanation": "Singly linked lists do not support random access. To find the i-th element, you must traverse from the head, which takes O(n) time."
+  },
+  {
+    "id": "dsa-ll-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Linked Lists",
+    "difficulty": "Medium",
+    "question": "What is the time complexity to insert a new node at the beginning of a singly linked list, given a pointer to the head node?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 0,
+    "explanation": "Inserting at the head only requires allocating the new node, pointing its next pointer to the current head, and updating the head pointer. This is a constant time O(1) operation."
+  },
+  {
+    "id": "dsa-ll-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Linked Lists",
+    "difficulty": "Hard",
+    "question": "Which algorithm is commonly used to detect a cycle in a linked list using two pointers moving at different speeds?",
+    "options": ["Dijkstra's Algorithm", "Kruskal's Algorithm", "Floyd's Cycle-Finding Algorithm", "Binary Search"],
+    "answer": 2,
+    "explanation": "Floyd's Cycle-Finding Algorithm (or Tortoise and Hare) uses a slow pointer (moves 1 step) and a fast pointer (moves 2 steps) to detect if a cycle exists."
+  },
+  {
+    "id": "dsa-ll-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Linked Lists",
+    "difficulty": "Easy",
+    "question": "In a doubly linked list, how many pointers does each node contain (excluding sentinel nodes)?",
+    "options": ["1", "2", "3", "0"],
+    "answer": 1,
+    "explanation": "Each node in a doubly linked list contains two pointers: one pointing to the next node and one pointing to the previous node."
+  },
+  {
+    "id": "dsa-ll-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Linked Lists",
+    "difficulty": "Medium",
+    "question": "What is the primary advantage of a circular linked list over a linear singly linked list?",
+    "options": ["O(1) access to any node", "Any node can be starting point for traversal", "Requires less memory per node", "Automatically sorted"],
+    "answer": 1,
+    "explanation": "In a circular linked list, the last node points back to the first node. Therefore, the entire list can be traversed starting from any node."
+  },
+  {
+    "id": "dsa-st-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "question": "Which ordering rule does a stack follow?",
+    "options": ["First-In, First-Out (FIFO)", "Last-In, First-Out (LIFO)", "Random access", "Sorted access"],
+    "answer": 1,
+    "explanation": "A stack follows last in, first out (LIFO). The most recently pushed item is popped first."
+  },
+  {
+    "id": "dsa-st-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "question": "What is the term used when trying to pop an element from an empty stack?",
+    "options": ["Overflow", "Underflow", "Garbage collection", "Dereferencing"],
+    "answer": 1,
+    "explanation": "Underflow occurs when attempting to pop or access an element from a stack that has no elements."
+  },
+  {
+    "id": "dsa-st-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Medium",
+    "question": "Which data structure is typically used by compilers to implement recursion and function calls?",
+    "options": ["Queue", "Stack", "Binary Tree", "Heap"],
+    "answer": 1,
+    "explanation": "Compilers use a call stack to store activation records, tracking local variables and return addresses for recursive and standard function calls."
+  },
+  {
+    "id": "dsa-st-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Medium",
+    "question": "What is the equivalent postfix expression for the infix expression: A + B * C?",
+    "options": ["A B C * +", "A B + C *", "+ * A B C", "A B C + *"],
+    "answer": 0,
+    "explanation": "Following operator precedence, B * C is evaluated first (BC*), then added to A, resulting in A BC* +."
+  },
+  {
+    "id": "dsa-st-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Hard",
+    "question": "How many stacks are minimum required to implement a queue?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1,
+    "explanation": "To implement a FIFO queue using LIFO stacks, you need at least two stacks (one for enqueueing, and one to reverse order for dequeueing)."
+  },
+  {
+    "id": "dsa-qu-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "difficulty": "Easy",
+    "question": "Which data structure follows the First-In, First-Out (FIFO) principle?",
+    "options": ["Stack", "Queue", "Binary Search Tree", "Max-Heap"],
+    "answer": 1,
+    "explanation": "A queue operates on a First-In, First-Out (FIFO) basis, meaning elements are inserted at the rear and removed from the front."
+  },
+  {
+    "id": "dsa-qu-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "difficulty": "Medium",
+    "question": "Which data structure is most suitable for implementing Breadth-First Search (BFS) on a graph?",
+    "options": ["Stack", "Queue", "Priority Queue", "Hash Map"],
+    "answer": 1,
+    "explanation": "BFS visits vertices level-by-level, which is naturally managed using a Queue to keep track of vertices to explore next."
+  },
+  {
+    "id": "dsa-qu-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "difficulty": "Easy",
+    "question": "In a standard queue implementation, where are insertions and deletions performed?",
+    "options": ["Insertions at front, deletions at rear", "Insertions at rear, deletions at front", "Insertions and deletions at both ends", "Insertions and deletions only at front"],
+    "answer": 1,
+    "explanation": "Elements are enqueued (inserted) at the rear and dequeued (deleted) from the front."
+  },
+  {
+    "id": "dsa-qu-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "difficulty": "Medium",
+    "question": "What is the primary benefit of a Circular Queue over a standard linear array queue?",
+    "options": ["Faster sorting time", "Avoids wasting memory space at the front of the array", "Allows random access of elements", "Requires no pointers"],
+    "answer": 1,
+    "explanation": "In a linear array queue, dequeuing leaves empty spaces at the front that cannot be reused. A circular queue connects the end back to the start, reusing empty slots."
+  },
+  {
+    "id": "dsa-qu-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "difficulty": "Hard",
+    "question": "What is a Deque (Double-Ended Queue)?",
+    "options": ["A queue with elements sorted in descending order", "A queue where elements can be inserted or deleted from either the front or the rear", "A queue that uses two distinct array buffers", "A queue that only allows deletion from the middle"],
+    "answer": 1,
+    "explanation": "A Double-Ended Queue (Deque) supports insertion and deletion at both the front and rear ends in O(1) time."
+  },
+  {
+    "id": "dsa-tr-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees",
+    "difficulty": "Hard",
+    "question": "In an AVL tree, what must be true for every node's balance factor?",
+    "options": ["Balance factor is -1, 0, or 1", "Every node has two children", "The tree is always complete", "All leaves are at the same level"],
+    "answer": 0,
+    "explanation": "AVL trees maintain height balance by keeping every node's balance factor between -1 and 1."
+  },
+  {
+    "id": "dsa-tr-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees",
+    "difficulty": "Easy",
+    "question": "In a binary search tree (BST), where is the minimum value always located?",
+    "options": ["The root node", "The rightmost node", "The leftmost node", "Any leaf node"],
+    "answer": 2,
+    "explanation": "In a BST, all elements to the left of a node are smaller than the node. Following the left children recursively leads to the leftmost node, which is the minimum value."
+  },
+  {
+    "id": "dsa-tr-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees",
+    "difficulty": "Hard",
+    "question": "What is the worst-case time complexity of searching for an element in a Red-Black Tree with n nodes?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 1,
+    "explanation": "Red-Black Trees are self-balancing binary search trees. Their height is guaranteed to be O(log n), so search, insertion, and deletion are always O(log n) even in the worst case."
+  },
+  {
+    "id": "dsa-tr-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees",
+    "difficulty": "Medium",
+    "question": "Which traversal of a Binary Search Tree (BST) outputs the node values in sorted ascending order?",
+    "options": ["Pre-order traversal", "In-order traversal", "Post-order traversal", "Level-order traversal"],
+    "answer": 1,
+    "explanation": "In-order traversal visits the left subtree, the root, and then the right subtree, which processes BST keys in strictly increasing order."
+  },
+  {
+    "id": "dsa-tr-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees",
+    "difficulty": "Medium",
+    "question": "What is the maximum number of nodes in a binary tree of height h (where height of root is 0)?",
+    "options": ["2^h", "2^(h+1) - 1", "2^h - 1", "h^2"],
+    "answer": 1,
+    "explanation": "A fully complete binary tree of height h has 2^(h+1) - 1 nodes. For example, height 0 has 2^1 - 1 = 1 node; height 1 has 2^2 - 1 = 3 nodes."
+  },
+  {
+    "id": "dsa-gr-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "question": "Which algorithm finds the shortest paths from a single source vertex to all other vertices in a weighted graph with non-negative edge weights?",
+    "options": ["Dijkstra's Algorithm", "Bellman-Ford Algorithm", "Floyd-Warshall Algorithm", "Prim's Algorithm"],
+    "answer": 0,
+    "explanation": "Dijkstra's algorithm solves the single-source shortest path problem for graphs with non-negative edge weights in O((V + E) log V) time using a priority queue."
+  },
+  {
+    "id": "dsa-gr-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graphs",
+    "difficulty": "Hard",
+    "question": "What is the time complexity of Prim's algorithm for finding a Minimum Spanning Tree (MST) using a binary heap?",
+    "options": ["O(V + E)", "O(E log V)", "O(V log V)", "O(V * E)"],
+    "answer": 1,
+    "explanation": "Using a binary heap, extracting the minimum vertex takes O(log V) and updating the keys takes O(log V) for each edge. Thus, the total time complexity is O((V + E) log V), which simplifies to O(E log V) for connected graphs."
+  },
+  {
+    "id": "dsa-gr-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "question": "Which representation of a graph is most space-efficient for a sparse graph with V vertices and E edges?",
+    "options": ["Adjacency Matrix", "Adjacency List", "Incidence Matrix", "Complete Graph representation"],
+    "answer": 1,
+    "explanation": "An adjacency list consumes O(V + E) space, which is highly efficient for sparse graphs (where E is much smaller than V^2). An adjacency matrix always requires O(V^2) space."
+  },
+  {
+    "id": "dsa-gr-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "question": "Which algorithm can detect cycles in a directed graph and is also used to find a linear ordering of vertices representing dependencies?",
+    "options": ["Kruskal's Algorithm", "Topological Sort (using DFS)", "Dijkstra's Algorithm", "Binary Search Tree Traversal"],
+    "answer": 1,
+    "explanation": "Topological sorting of a directed acyclic graph (DAG) produces a linear ordering of its vertices. DFS can perform this sorting and detect cycles if a back edge is encountered."
+  },
+  {
+    "id": "dsa-gr-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graphs",
+    "difficulty": "Hard",
+    "question": "Which algorithm should be used to find the shortest path from a single source vertex to all other vertices in a graph that contains negative edge weights?",
+    "options": ["Dijkstra's Algorithm", "Bellman-Ford Algorithm", "Floyd-Warshall Algorithm", "Kruskal's Algorithm"],
+    "answer": 1,
+    "explanation": "Bellman-Ford algorithm can handle negative edge weights and detect negative cycles, whereas Dijkstra's algorithm may fail or run indefinitely."
+  },
+  {
+    "id": "dsa-hs-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "difficulty": "Medium",
+    "question": "What is the average-case search time in a well-designed hash table?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 0,
+    "explanation": "With a good hash function and controlled load factor, search is constant time on average, i.e., O(1)."
+  },
+  {
+    "id": "dsa-hs-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "difficulty": "Hard",
+    "question": "Which collision resolution technique chains keys that hash to the same slot using a linked list?",
+    "options": ["Linear Probing", "Quadratic Probing", "Double Hashing", "Chaining"],
+    "answer": 3,
+    "explanation": "Chaining (or open hashing) resolves collisions by storing all elements that hash to the same slot in a linked list or another dynamic data structure attached to that slot."
+  },
+  {
+    "id": "dsa-hs-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "difficulty": "Easy",
+    "question": "What is a hash collision in a hash table?",
+    "options": ["Two different keys produce the same hash value", "The hash table becomes completely full", "A key maps to a negative index", "The hash function returns a float value"],
+    "answer": 0,
+    "explanation": "A collision occurs when two distinct keys produce the identical hash code, mapping to the same bucket in the hash table."
+  },
+  {
+    "id": "dsa-hs-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "difficulty": "Medium",
+    "question": "What is the worst-case search time complexity in a hash table that resolves collisions using singly linked lists (Chaining)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 2,
+    "explanation": "In the worst case, all keys hash to the same slot, turning the hash table into a single linked list of length n, which requires O(n) search time."
+  },
+  {
+    "id": "dsa-hs-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "difficulty": "Hard",
+    "question": "What is the load factor of a hash table?",
+    "options": ["The ratio of occupied slots to total number of slots", "The time taken to compute a hash value", "The number of collisions divided by total elements", "The maximum number of items a single bucket can store"],
+    "answer": 0,
+    "explanation": "The load factor (usually represented by alpha) is defined as n/m, where n is the number of occupied slots (or items stored) and m is the total number of slots (buckets) in the table."
+  },
+  {
+    "id": "dsa-hp-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "question": "What is the time complexity of inserting a new element into a binary heap of size n?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 1,
+    "explanation": "Inserting into a binary heap involves placing the element at the end and bubbling it up (heapifying up) along the path to the root, which has a maximum height of O(log n)."
+  },
+  {
+    "id": "dsa-hp-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "difficulty": "Easy",
+    "question": "In a binary max-heap, where is the largest element always located?",
+    "options": ["At the leftmost leaf node", "At the root node", "At the rightmost leaf node", "In the middle level"],
+    "answer": 1,
+    "explanation": "A max-heap maintains the property that every parent node is greater than or equal to its children. Thus, the absolute maximum is always at the root."
+  },
+  {
+    "id": "dsa-hp-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "question": "What is the time complexity to extract the minimum element from a binary min-heap of size n?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 1,
+    "explanation": "Extracting the root takes O(1) access, but we must swap the root with the last leaf node and heapify down to restore the heap property, which takes O(log n) time."
+  },
+  {
+    "id": "dsa-hp-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "difficulty": "Hard",
+    "question": "What is the time complexity of building a binary heap from an unsorted array of n elements using the bottom-up Heapify method (Floyd's algorithm)?",
+    "options": ["O(log n)", "O(n)", "O(n log n)", "O(n^2)"],
+    "answer": 1,
+    "explanation": "Building a heap bottom-up takes linear O(n) time because the majority of nodes are near the leaves, where heapify operations take very few steps."
+  },
+  {
+    "id": "dsa-hp-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "question": "Which binary tree property is strictly maintained by a binary heap?",
+    "options": ["Full binary tree", "Complete binary tree", "Perfect binary tree", "Degenerate tree"],
+    "answer": 1,
+    "explanation": "A binary heap is represented as a complete binary tree (every level is filled except possibly the last, which is filled from left to right), allowing it to be stored efficiently in an array."
+  },
+  {
+    "id": "dsa-sr-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "difficulty": "Easy",
+    "question": "What is the best-case time complexity of Bubble Sort when the input array is already sorted, assuming an optimized implementation?",
+    "options": ["O(1)", "O(n)", "O(n log n)", "O(n^2)"],
+    "answer": 1,
+    "explanation": "An optimized Bubble Sort can check if any swaps were made in the first pass. If no swaps were made, the array is sorted, completing in O(n) time."
+  },
+  {
+    "id": "dsa-sr-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "question": "Which sorting algorithm is stable and guarantees a time complexity of O(n log n) in the worst case?",
+    "options": ["Quick Sort", "Heap Sort", "Merge Sort", "Selection Sort"],
+    "answer": 2,
+    "explanation": "Merge Sort is a stable divide-and-conquer algorithm that runs in O(n log n) time in all cases (best, average, worst)."
+  },
+  {
+    "id": "dsa-sr-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "difficulty": "Hard",
+    "question": "What is the worst-case time complexity of Quick Sort, and when does it occur?",
+    "options": ["O(n log n), when the array is randomly shuffled", "O(n^2), when the pivot consistently splits the array into highly unbalanced partitions", "O(n log n), when the pivot always splits the array into two equal halves", "O(n^2), when all elements are identical and we use an optimized partition scheme"],
+    "answer": 1,
+    "explanation": "Quick Sort worst-case is O(n^2), which occurs when the pivot selection consistently results in extremely unbalanced partitions (e.g., choosing the first or last element of an already sorted array)."
+  },
+  {
+    "id": "dsa-sr-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "difficulty": "Easy",
+    "question": "Which sorting algorithm splits the input array into a sorted and an unsorted part, repeatedly picking the minimum element from the unsorted part and putting it in the sorted part?",
+    "options": ["Insertion Sort", "Selection Sort", "Bubble Sort", "Quick Sort"],
+    "answer": 1,
+    "explanation": "Selection sort divides the array into sorted and unsorted regions, finds the smallest item in the unsorted region, and swaps it to the end of the sorted region."
+  },
+  {
+    "id": "dsa-sr-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "question": "What does it mean for a sorting algorithm to be 'stable'?",
+    "options": ["It uses O(1) auxiliary space", "It maintains the relative order of elements with equal keys", "It guarantees O(n log n) time complexity in all cases", "It does not use recursion"],
+    "answer": 1,
+    "explanation": "A stable sort preserves the initial relative order of records with equal keys."
+  },
+  {
+    "id": "dsa-dp-1",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "question": "What is the technique called where we store the results of expensive function calls to avoid repeating the same computations in dynamic programming?",
+    "options": ["Recursion", "Tabulation", "Memoization", "Backtracking"],
+    "answer": 2,
+    "explanation": "Memoization is a top-down caching technique that stores the results of function calls so they can be reused when the same inputs occur again."
+  },
+  {
+    "id": "dsa-dp-2",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Hard",
+    "question": "Which of the following is a primary difference between Dynamic Programming and Divide-and-Conquer?",
+    "options": [
+      "Dynamic Programming only works with arrays, while Divide-and-Conquer works with trees",
+      "Dynamic Programming is used for overlapping subproblems, whereas Divide-and-Conquer is typically used for non-overlapping, independent subproblems",
+      "Divide-and-Conquer requires O(n) extra space, whereas Dynamic Programming requires no extra space",
+      "Dynamic Programming is always iterative, while Divide-and-Conquer is always recursive"
+    ],
+    "answer": 1,
+    "explanation": "Dynamic Programming is applied when subproblems overlap (i.e. the same subproblems are solved repeatedly). Divide-and-conquer solves independent subproblems (like in Merge Sort)."
+  },
+  {
+    "id": "dsa-dp-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Easy",
+    "question": "What is the bottom-up approach of Dynamic Programming commonly referred to as?",
+    "options": ["Memoization", "Tabulation", "Backtracking", "Divide and Conquer"],
+    "answer": 1,
+    "explanation": "Tabulation is the bottom-up approach where we solve the smallest subproblems first and fill a table (usually an array or matrix) iteratively."
+  },
+  {
+    "id": "dsa-dp-4",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "question": "Which of the following problems can be solved using Dynamic Programming?",
+    "options": ["Fibonacci Sequence", "0/1 Knapsack Problem", "Longest Common Subsequence", "All of the above"],
+    "answer": 3,
+    "explanation": "Fibonacci, 0/1 Knapsack, and Longest Common Subsequence are all classic examples of problems that exhibit overlapping subproblems and optimal substructure, making them solvable by dynamic programming."
+  },
+  {
+    "id": "dsa-dp-5",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Hard",
+    "question": "In Dynamic Programming, what does the term 'optimal substructure' mean?",
+    "options": [
+      "The space complexity of the algorithm is always O(n)",
+      "An optimal solution to the problem can be constructed from optimal solutions to its subproblems",
+      "The subproblems do not overlap with each other",
+      "The problem can only be solved using a recursive function with memoization"
+    ],
+    "answer": 1,
+    "explanation": "A problem has optimal substructure if an optimal solution to the overall problem contains within it optimal solutions to the subproblems."
+  }
+]
