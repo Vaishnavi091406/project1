@@ -721,12 +721,28 @@ function renderSummary() {
   const average = attempts.length ? Math.round(attempts.reduce((sum, item) => sum + item.percent, 0) / attempts.length) : 0;
   const historicalStats = getHistoricalTopicStats();
 
+  let strongestTopic = "";
+  let weakestTopic = "";
+
+  if (historicalStats.length > 0) {
+    const weakest = historicalStats[0];
+    const strongest = historicalStats[historicalStats.length - 1];
+
+    if (strongest.percent >= 80) {
+      strongestTopic = `${strongest.name} (${strongest.percent}%)`;
+    }
+    if (weakest.percent < 80) {
+      weakestTopic = `${weakest.name} (${weakest.percent}%)`;
+    }
+  }
+
   $("#summary").classList.remove("hidden");
   $("#summary").innerHTML = `
     <div class="cards">
-      ${stat("Question Bank", questions.length, "Total questions")}
-      ${stat("Attempts", attempts.length, "Saved history")}
+      ${stat("Quizzes Taken", attempts.length, "Saved attempts")}
       ${stat("Average Score", `${average}%`, attempts.length ? "Across all attempts" : "No attempts yet")}
+      ${stat("Strongest Topic", strongestTopic || "", strongestTopic ? "Highest average score" : "Requires >= 80%")}
+      ${stat("Weakest Topic", weakestTopic || "", weakestTopic ? "Lowest average score" : "No topics < 80%")}
     </div>
     <section class="panel progress-panel">
       <h2>Overall Topic Proficiency</h2>
